@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #101329, #202b50);
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.game {
+  width: 100%;
+  max-width: 430px;
+  text-align: center;
+  background: #191f3c;
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 15px 50px #0008;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+  color: #55e6ff;
+}
+
+.subtitle {
+  color: #aab5d5;
+  margin-bottom: 25px;
+}
+
+.modes {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.modes button {
+  flex: 1;
+  background: #303a60;
+  color: white;
+}
+
+button.active {
+  background: #00c9e8;
+  color: #101329;
+}
+
+.status {
+  background: #252e50;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.cell {
+  aspect-ratio: 1;
+  background: #293354;
+  border: 2px solid #39486e;
+  border-radius: 15px;
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.cell:hover:not(:disabled) {
+  background: #35446b;
+}
+
+.cell:disabled {
+  cursor: default;
+}
+
+.cell.x {
+  color: #52dcff;
+}
+
+.cell.o {
+  color: #ff7cbb;
+}
+
+.cell.win {
+  background: #176e65;
+  border-color: #56ffd8;
+}
+
+.scores {
+  display: flex;
+  justify-content: space-around;
+  margin: 22px 0;
+  background: #252e50;
+  padding: 15px 5px;
+  border-radius: 12px;
+}
+
+.score {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.score strong {
+  font-size: 24px;
+  color: #55e6ff;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
+  flex: 1;
+  background: #00c9e8;
+  color: #101329;
+}
+
+.actions button:last-child {
+  background: #39486e;
+  color: white;
+}
+
+.note {
+  color: #8795ba;
+  font-size: 12px;
+  margin-top: 18px;
+}

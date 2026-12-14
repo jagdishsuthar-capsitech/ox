@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Ultimate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game">
+        <h1>⭕ TIC TAC TOE</h1>
+        <p class="subtitle">Ultimate Battle Arena</p>
+
+        <div class="modes">
+            <button id="two" class="active">2 Players</button>
+            <button id="computer">🤖 Computer</button>
+        </div>
+
+        <div class="status" id="status">Player X's Turn</div>
+
+        <div class="board" id="board"></div>
+
+        <div class="scores">
+            <div class="score">
+                <span id="nameX">Player X</span>
+                <strong id="scoreX">0</strong>
+            </div>
+            <div class="score">
+                <span id="nameO">Player O</span>
+                <strong id="scoreO">0</strong>
+            </div>
+            <div class="score">
+                <span>Draws</span>
+                <strong id="draws">0</strong>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button id="restart">↻ Restart</button>
+            <button id="reset">Reset Scores</button>
+        </div>
+
+        <p class="note">HTML • CSS • JavaScript</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

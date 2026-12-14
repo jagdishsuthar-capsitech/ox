@@ -1,170 +1,235 @@
 # ⭕ Tic Tac Toe Ultimate
 
-A modern, responsive Tic Tac Toe game built using **HTML, CSS, and JavaScript**.
+\<p align="center">
+&#x20; A modern, responsive Tic Tac Toe game built using HTML, CSS, and JavaScript.
+&#x20; \<br />
+&#x20; Play with a friend or challenge an unbeatable AI powered by the Minimax algorithm.
+\</p>
 
-Play with your friend in 2-player mode or challenge an unbeatable computer AI powered by the Minimax algorithm.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)" alt="HTML5" />
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)" alt="CSS3" />
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black)" alt="JavaScript" />
+&#x20; \<img src="[https://img.shields.io/badge/Responsive-Design-success](https://img.shields.io/badge/Responsive-Design-success)" alt="Responsive Design" />
+&#x20; \<img src="[https://img.shields.io/badge/Version-1.0.0-purple](https://img.shields.io/badge/Version-1.0.0-purple)" alt="Version" />
+\</p>
 
 ---
+
+## 📖 About The Project
+
+**Tic Tac Toe Ultimate** is a browser-based game that brings the classic Tic Tac Toe experience to a modern gaming interface.
+
+The game offers two different playing modes:
+
+- **2 Players:** Play against a friend on the same device.
+- **Computer:** Challenge an intelligent computer opponent using the Minimax algorithm.
+
+It includes score tracking, automatic restarts, winning animations, and a responsive design that works across different screen sizes.
 
 ## 🚀 Features
 
-- 👥 **Two Player Mode** – Play with friends.
-- 🤖 **Computer Mode** – Play against an intelligent AI.
-- 🧠 **Unbeatable AI** – Uses the Minimax algorithm.
+- 👥 **Two Player Mode** – Play against your friends.
+- 🤖 **Computer Mode** – Challenge an intelligent AI opponent.
+- 🧠 **Unbeatable AI** – Uses the Minimax algorithm for optimal moves.
 - 🏆 **Scoreboard** – Tracks Player X, Player O, and draws.
-- 🔄 **Auto Restart** – Automatically starts a new game after 2 seconds when someone wins or the game ends in a draw.
+- 🔄 **Automatic Restart** – Starts a new round automatically after 2 seconds when the game ends.
 - 🎯 **Winning Highlight** – Highlights the winning combination.
-- 📱 **Responsive Design** – Works on mobile, tablet, and desktop.
-- 🎨 **Modern UI** – Beautiful gradient background and gaming interface.
-- 🔁 **Manual Restart** – Restart the current game anytime.
-- 🧹 **Reset Scores** – Reset all scores to zero.
+- 📱 **Responsive Design** – Supports mobile, tablet, and desktop screens.
+- 🎨 **Modern UI** – Beautiful gradients, smooth transitions, and gaming-inspired styling.
+- 🔁 **Manual Restart** – Restart the current round anytime.
+- 🧹 **Reset Scores** – Reset all scoreboard values.
+- ⚡ **Lightweight** – No external libraries or frameworks required.
 
----
+## 🖥️ Technologies Used
 
-## 🛠️ Technologies Used
+| Technology        | Purpose                                    |
+| ----------------- | ------------------------------------------ |
+| HTML5             | Game structure                             |
+| CSS3              | Styling, animations, and responsive layout |
+| JavaScript        | Game logic and interactions                |
+| Minimax Algorithm | Intelligent computer opponent              |
 
-| Technology        | Purpose                       |
-| ----------------- | ----------------------------- |
-| HTML5             | Website structure             |
-| CSS3              | Styling and responsive design |
-| JavaScript        | Game logic and functionality  |
-| Minimax Algorithm | Computer AI                   |
+## 📸 Screenshots
 
----
+Add your actual game screenshots in the `screenshots` folder.
+
+### Main Game
+
+### Computer Mode
+
+### Winning Screen
+
+> Replace these image paths with your actual screenshots.
 
 ## 📂 Project Structure
 
 ```text
 Tic-Tac-Toe/
 │
-├── index.html       # Main HTML file
-├── style.css        # Website styling
-├── script.js        # Game logic and AI
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+├── LICENSE
 │
-└── README.md        # Project documentation
+└── screenshots/
+    ├── main-game.png
+    ├── computer-mode.png
+    └── winning-screen.png
 ```
 
----
+## 💻 Getting Started
 
-## 💻 How to Run the Project
+Follow these instructions to run the project locally.
 
-### Method 1: Using a Browser
+### Requirements
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Make sure all four files are in the same folder.
-4. Double-click `index.html`.
-5. The game will open in your default browser.
+- A modern web browser.
+- Visual Studio Code (recommended).
+- Git (optional).
 
-### Method 2: Using VS Code
+### Installation
 
-1. Install [Visual Studio Code](https://code.visualstudio.com/).
-2. Open VS Code.
-3. Select **File → Open Folder**.
-4. Choose the Tic-Tac-Toe project folder.
-5. Open `index.html`.
-6. Right-click inside the editor.
-7. Select **Open with Live Server**.
+**1. Clone the repository**
 
-If Live Server is not installed:
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
 
-1. Open the Extensions panel in VS Code.
-2. Search for `Live Server`.
-3. Install the extension.
-4. Right-click `index.html`.
-5. Click **Open with Live Server**.
+**2. Navigate to the project directory**
 
-Your game will open in the browser.
+```bash
+cd Tic-Tac-Toe
+```
 
----
+**3. Open the project in VS Code**
+
+```bash
+code .
+```
+
+**4. Run the game**
+
+Open `index.html` directly in your browser.
+
+Alternatively, install the Live Server extension in VS Code and select **Open with Live Server**.
 
 ## 🎮 How to Play
 
 ### 1. Two Player Mode
 
+- Select **2 Players**.
 - Player X starts first.
-- Player O plays next.
-- Players take turns selecting empty boxes.
+- Player O takes the next turn.
+- Players take turns selecting empty cells.
 - The first player to get three marks in a row, column, or diagonal wins.
 
 ### 2. Computer Mode
 
-- Select the Computer button.
+- Select **Computer**.
 - You play as X.
 - The computer plays as O.
-- The computer uses the Minimax algorithm to choose the best possible move.
-- The AI plays optimally and cannot be defeated.
+- The AI calculates the best possible move using Minimax.
+- The computer plays optimally and cannot be defeated.
 
 ### 3. Automatic Restart
 
-- When a player wins, the winning message appears.
-- When the game ends in a draw, a draw message appears.
-- After 2 seconds, the board automatically resets.
-- Your scoreboard remains unchanged.
+- A winning message appears when a player wins.
+- A draw message appears when all cells are filled without a winner.
+- The result remains visible for 2 seconds.
+- A new round starts automatically.
+- Scores remain unchanged between rounds.
 
----
+### 4. Score Management
 
-## 🧠 AI Algorithm
+- **Restart:** Starts a fresh round without changing scores.
+- **Reset Scores:** Resets all scores to zero and starts a fresh round.
 
-The computer opponent uses the **Minimax Algorithm**.
+## 🧠 How the Minimax Algorithm Works
 
-Minimax is a decision-making algorithm used in two-player games.
+The computer opponent uses the **Minimax algorithm**, a recursive decision-making algorithm commonly used in two-player games.
 
-It evaluates possible moves and chooses the best move to maximize its chance of winning while minimizing the opponent's chance of winning.
+It evaluates possible game outcomes and chooses the move that maximizes its own chances of winning while minimizing the opponent's chances.
 
-### AI Highlights
+### Algorithm Highlights
 
-- Searches possible game outcomes.
-- Prioritizes winning moves.
-- Blocks opponent winning moves.
-- Plays optimally.
+- Evaluates possible future moves.
+- Identifies immediate winning opportunities.
+- Blocks the opponent's winning opportunities.
+- Considers possible game outcomes.
+- Selects the optimal move.
 - Guarantees at least a draw against perfect play.
 
----
+### How It Evaluates Moves
+
+| Outcome       |          Score |
+| ------------- | -------------: |
+| Computer wins | Positive score |
+| Human wins    | Negative score |
+| Draw          |              0 |
+
+The algorithm also considers search depth to prefer faster wins and delay unavoidable losses.
+
+## 📚 What I Learned
+
+While developing this project, I gained practical experience with:
+
+- HTML page structure and semantic elements.
+- CSS Grid and Flexbox.
+- Responsive web design.
+- JavaScript DOM manipulation.
+- Event handling and click events.
+- Arrays, loops, and conditional statements.
+- Game-state management.
+- Recursive functions.
+- Minimax algorithm implementation.
+- Timers using `setTimeout()` and `clearTimeout()`.
 
 ## ⚙️ Requirements
 
-You only need:
+- HTML5-compatible browser.
+- CSS3 support.
+- JavaScript enabled.
 
-- A modern web browser.
-- A text editor (VS Code recommended).
+No additional libraries, frameworks, databases, or backend services are required.
 
-No additional libraries, frameworks, databases, or backend servers are required.
-
----
-
-## 📸 Game Modes
-
-| Mode      | Description                    |
-| --------- | ------------------------------ |
-| 2 Players | Play against another person    |
-| Computer  | Play against the unbeatable AI |
-
----
+The game can run offline once the project files are available.
 
 ## 🔮 Future Improvements
 
-Possible future updates:
+Possible future enhancements:
 
 - [ ] Sound effects.
 - [ ] Dark and light themes.
-- [ ] Difficulty levels.
+- [ ] Easy, Medium, and Hard difficulty levels.
 - [ ] Online multiplayer.
 - [ ] Game history.
-- [ ] Player name customization.
-- [ ] Better animations.
-- [ ] Local storage for permanent scores.
+- [ ] Custom player names.
+- [ ] Local Storage for persistent scores.
+- [ ] Player statistics and win percentages.
+- [ ] Improved animations and visual effects.
+- [ ] Keyboard navigation.
 
----
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome!
+
+If you would like to contribute:
+
+1. Fork the repository.
+2. Create a new feature branch.
+3. Make your changes.
+4. Commit your changes.
+5. Open a Pull Request.
 
 ## 📌 Important Notes
 
 - Keep `index.html`, `style.css`, and `script.js` in the same directory.
-- Do not rename files unless you also update their references in the HTML file.
-- The game works without an internet connection.
-- Scores reset when the page is refreshed.
-
----
+- Do not rename files without updating their references.
+- Scores are stored in memory and reset when the page is refreshed.
+- The computer AI uses optimal Minimax decision-making.
+- The project does not require a backend or database.
 
 ## 👨‍💻 Author
 
@@ -172,10 +237,16 @@ Possible future updates:
 
 Built with ❤️ using HTML, CSS, and JavaScript.
 
-© 2026 Jagdish. All Rights Reserved.
+## 📄 License
+
+This project is available for personal and educational use.
+
+See the [LICENSE](LICENSE) file for licensing details.
 
 ---
 
-## 📄 License
-
-This project is open source and available for personal and educational use.
+\<p align="center">
+&#x20; Made with ❤️ by Jagdish
+&#x20; \<br />
+&#x20; © 2026 Jagdish. All Rights Reserved.
+\</p>

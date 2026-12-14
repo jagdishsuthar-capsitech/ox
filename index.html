@@ -4,49 +4,195 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Play Tic Tac Toe Ultimate with friends or challenge an AI powered by Minimax.">
+
     <title>Tic Tac Toe Ultimate</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="game">
-        <h1>⭕ TIC TAC TOE</h1>
-        <p class="subtitle">Ultimate Battle Arena</p>
+    <main class="game">
 
-        <div class="modes">
-            <button id="two" class="active">2 Players</button>
-            <button id="computer">🤖 Computer</button>
+        <header class="header">
+            <div>
+                <h1>💖 TIC TAC TOE</h1>
+                <p class="subtitle">Ultimate Battle Arena</p>
+            </div>
+
+            <button id="settingsToggle" class="settings-button" aria-label="Open game settings" title="Settings">
+                ⚙️
+            </button>
+        </header>
+
+        <!-- GAME MODES -->
+        <section class="modes">
+            <button id="two" class="mode-button active">
+                👥 2 Players
+            </button>
+
+            <button id="computer" class="mode-button">
+                🤖 Computer
+            </button>
+        </section>
+
+        <!-- PLAYER NAMES -->
+        <section class="player-settings">
+            <div class="name-field">
+                <label for="playerX">Player X Name</label>
+                <input id="playerX" type="text" maxlength="20" placeholder="Player X">
+            </div>
+
+            <div class="name-field" id="playerOField">
+                <label for="playerO">Player O Name</label>
+                <input id="playerO" type="text" maxlength="20" placeholder="Player O">
+            </div>
+        </section>
+
+        <!-- AI DIFFICULTY -->
+        <section id="difficultySection" class="difficulty-section hidden">
+            <label for="difficulty">🤖 AI Difficulty</label>
+
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard" selected>Hard</option>
+            </select>
+        </section>
+
+        <!-- GAME STATUS -->
+        <div class="status" id="status" aria-live="polite">
+            Player X's Turn
         </div>
 
-        <div class="status" id="status">Player X's Turn</div>
+        <!-- GAME BOARD -->
+        <section class="board" id="board" aria-label="Tic Tac Toe game board">
+        </section>
 
-        <div class="board" id="board"></div>
+        <!-- SCOREBOARD -->
+        <section class="scores">
 
-        <div class="scores">
             <div class="score">
                 <span id="nameX">Player X</span>
                 <strong id="scoreX">0</strong>
             </div>
+
             <div class="score">
                 <span id="nameO">Player O</span>
                 <strong id="scoreO">0</strong>
             </div>
+
             <div class="score">
                 <span>Draws</span>
                 <strong id="draws">0</strong>
             </div>
-        </div>
 
-        <div class="actions">
-            <button id="restart">↻ Restart</button>
-            <button id="reset">Reset Scores</button>
-        </div>
+        </section>
 
-        <p class="note">HTML • CSS • JavaScript</p>
-    </div>
+        <!-- STATISTICS -->
+        <section class="statistics">
+
+            <h2>📊 Game Statistics</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <span>Total Matches</span>
+                    <strong id="totalMatches">0</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span id="statsXName">Player X Wins</span>
+                    <strong id="winsX">0</strong>
+                    <small id="rateX">0% Win Rate</small>
+                </div>
+
+                <div class="stat-card">
+                    <span id="statsOName">Player O Wins</span>
+                    <strong id="winsO">0</strong>
+                    <small id="rateO">0% Win Rate</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>Draw Rate</span>
+                    <strong id="drawRate">0%</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ACTION BUTTONS -->
+        <section class="actions">
+
+            <button id="restart">
+                ↻ Restart
+            </button>
+
+            <button id="reset">
+                🧹 Reset Scores
+            </button>
+
+        </section>
+
+        <!-- SETTINGS -->
+        <section id="settingsPanel" class="settings-panel hidden">
+
+            <div class="settings-header">
+                <h2>⚙️ Game Settings</h2>
+
+                <button id="closeSettings" class="close-button" aria-label="Close settings">
+                    ✕
+                </button>
+            </div>
+
+            <div class="setting-row">
+                <label for="soundToggle">🔊 Sound Effects</label>
+                <input id="soundToggle" type="checkbox" checked>
+            </div>
+
+            <div class="setting-row">
+                <label for="animationToggle">✨ Animations</label>
+                <input id="animationToggle" type="checkbox" checked>
+            </div>
+
+            <div class="setting-row">
+                <label for="themeSelect">🎨 Theme</label>
+
+                <select id="themeSelect">
+                    <option value="dark">Dark</option>
+                    <option value="light">Light</option>
+                </select>
+            </div>
+
+            <div class="setting-row delay-setting">
+                <label for="restartDelay">
+                    ⏱️ Auto Restart Delay
+                    <strong id="delayValue">2 seconds</strong>
+                </label>
+
+                <input id="restartDelay" type="range" min="0" max="10" value="2">
+            </div>
+
+            <p class="settings-note">
+                Your settings are automatically saved.
+            </p>
+
+        </section>
+
+        <p class="note">
+            HTML • CSS • JavaScript • Minimax AI
+        </p>
+
+        <footer>
+            Made with ❤️ by Jagdish
+        </footer>
+
+    </main>
 
     <script src="script.js"></script>
+
 </body>
 
 </html>
